@@ -1,0 +1,16 @@
+{
+  "name": "gta-gas-price-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that posts Toronto & GTA gas prices on a schedule",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "register": "node register-commands.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "discord.js": "^14.15.3",
+    "node-cron": "^3.0.3"
+  }
+}
