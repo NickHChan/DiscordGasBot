@@ -66,15 +66,3 @@ After running `node register-commands.js` once, users in your server can type:
 to fetch the latest prices on-demand, anytime.
 
 ---
-
-## 🔄 Keeping it Running 24/7
-
-Use **PM2** to keep the bot alive:
-```bash
-npm install -g pm2
-pm2 start bot.js --name gas-bot
-pm2 save
-pm2 startup
-```
-
-Or deploy to a free/cheap host like **Railway**, **Fly.io**, or a **VPS**.
